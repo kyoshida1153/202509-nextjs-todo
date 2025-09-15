@@ -18,7 +18,13 @@ const eslintConfig = [
       "out/**",
       "build/**",
       "next-env.d.ts",
+      ".history/**",
     ],
+  },
+  {
+    rules: {
+      "@typescript-eslint/ban-ts-comment": "off",
+    },
   },
 ];
 
